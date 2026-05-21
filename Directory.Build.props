@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Redirect intermediate build files out of the plugins folder
+         so BepInEx doesn't accidentally load the obj/Release DLL -->
+    <BaseIntermediateOutputPath>C:\Users\Ares.Voth\AppData\Local\Temp\MikuBeamBuild\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>
